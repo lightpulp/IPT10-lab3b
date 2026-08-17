@@ -18,8 +18,13 @@ if (isset($_FILES['file'])) {
         echo "<source src='$target' type='audio/mpeg'>";
         echo "Your browser does not support audio playback.";
         echo "</audio>";
+    } elseif (str_starts_with($file['type'], 'image/')) {
+        move_uploaded_file($file['tmp_name'], $target);
+
+        echo "<h2>Uploaded Image</h2>";
+        echo "<img src='$target' width='500'>";
     } else {
-        echo "Only PDF or MP3 files are allowed.";
+        echo "Only PDF, MP3, or image files are allowed.";
     }
 }
 ?>

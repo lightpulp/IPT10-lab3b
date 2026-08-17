@@ -21,6 +21,7 @@
   <div class="col">
     <h4>File Upload</h4>
 
+<<<<<<< HEAD
     <form action="upload.php" method="POST" enctype="multipart/form-data">
         <div class="p-card">
             <h3>PDF File</h3>
@@ -44,6 +45,16 @@
                 </p>
             </div>
 
+=======
+        <form action="upload.php" method="POST" enctype="multipart/form-data">
+            <div class="p-card">
+                <h3>Image File</h3>
+                <p class="p-card__content">
+                    <input type="file" name="file" accept="image/*" />
+                </p>
+            </div>
+
+>>>>>>> image-file-upload
             <div>
                 <button type="submit">
                     Upload
