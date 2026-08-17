@@ -22,6 +22,7 @@
     <h4>File Upload</h4>
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     <form action="upload.php" method="POST" enctype="multipart/form-data">
         <div class="p-card">
             <h3>PDF File</h3>
@@ -55,6 +56,16 @@
             </div>
 
 >>>>>>> image-file-upload
+=======
+        <form action="upload.php" method="POST" enctype="multipart/form-data">
+            <div class="p-card">
+                <h3>Video File</h3>
+                <p class="p-card__content">
+                    <input type="file" name="file" accept=".mp4" />
+                </p>
+            </div>
+
+>>>>>>> video-file-upload
             <div>
                 <button type="submit">
                     Upload
