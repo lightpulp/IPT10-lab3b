@@ -36,6 +36,21 @@
         </div>
     </form>
 
+        <form action="upload.php" method="POST" enctype="multipart/form-data">
+            <div class="p-card">
+                <h3>Audio File</h3>
+                <p class="p-card__content">
+                    <input type="file" name="file" accept=".mp3" />
+                </p>
+            </div>
+
+            <div>
+                <button type="submit">
+                    Upload
+                </button>
+            </div>
+        </form>
+        
     </div>
   <div class="col">
   <img class="p-logo-section__logo" src="https://www.auf.edu.ph/home/images/mascot/CCS.png" alt="College of Computing Studies">
